@@ -1,0 +1,233 @@
+@font-face {
+    font-family: "QuickSand";
+    src: url("fonts/Quicksand-Medium.ttf");
+}
+
+* {
+    font-family: "QuickSand";
+    font-size: 14px;
+}
+
+.icon {
+    background-image: url("resource/icon.png");
+    width: 500px;
+}
+
+.header-icon {
+    width: 200px;
+    cursor: pointer;
+}
+
+.acc-icon {
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+    border-width: 1px;
+    border-style: solid;
+    padding: 2px;
+}
+
+.header-item {
+    transition-duration: 1s;
+    cursor: pointer;
+}
+
+.header-item:hover {
+    transition-duration: 1s;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+
+.carousel-img {
+    height: 450px;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.home-categoryView {
+    cursor: pointer;
+    transition-duration: 800ms;
+}
+
+.home-categoryView:hover {
+    cursor: pointer;
+    transform: scale(1.04);
+    transition-duration: 800ms;
+}
+
+.home-card {
+    transition-duration: 800ms;
+}
+
+.home-card:hover {
+    transition-duration: 800ms;
+    box-shadow: #b4b4b2 0px 0px 15px 5px;
+}
+
+.photography-caption {
+    margin-bottom: 200px;
+    margin-right: 600px;
+    background-color: rgba(192, 192, 192, 0.253);
+}
+
+.item-img {
+    cursor: pointer;
+    transition-duration: 800ms;
+}
+
+.item-img:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+    transition-duration: 500ms;
+}
+
+.item-img:hover~.item-caption {
+    transition-duration: 500ms;
+    color: rgb(255, 193, 7);
+}
+
+.item-caption {
+    transition: color 500ms ease;
+}
+
+.poster-caption {
+    margin-bottom: 250px;
+    margin-right: 500px;
+}
+
+.poster-title {
+    font-size: 50px;
+    color: black;
+    font-weight: bold;
+}
+
+.card-item {
+    transition-duration: 800ms;
+}
+
+.card-item:hover {
+    transition-duration: 800ms;
+    box-shadow: #b4b4b2 0px 0px 15px 5px;
+}
+
+.main-img {
+    height: 400px;
+    background-image: url("resource/empty.svg");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: rgba(218, 213, 213, 0.753);
+}
+
+.profileCarousel-img {
+    height: 250px;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.myProfile-caption {
+    margin-bottom: 50px;
+    margin-left: 600px;
+}
+
+.invoice-img {
+    height: 250px;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.background {
+    background-image: url("resource/background.jpg");
+}
+
+.palet {
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.575);
+}
+
+.vector {
+    background-image: url("resource/Admin-amico.svg");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.invoiceImage {
+    height: 80px;
+    background-image: url("resource/icon.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.adminHover:hover {
+    background-color: rgb(183, 183, 245);
+    border-radius: 5px;
+    /* background-color: rgba(223, 217, 228, 0.651); */
+}
+
+.adminDiv1,
+.adminDiv2,
+.adminDiv3,
+.adminDiv4,
+.adminDiv5,
+.adminDiv6,
+.adminDiv7,
+.adminDivM {
+    background-color: rgb(125, 160, 250);
+    border-radius: 10px;
+    color: white;
+    box-shadow: rgba(145, 145, 145, 0.73) 0px 10px 10px 2px;
+}
+
+.adminDiv2 {
+    background-color: rgb(71, 71, 161);
+}
+
+.adminDiv3 {
+    background-color: rgb(121, 120, 233);
+}
+
+.adminDiv4 {
+    background-color: rgb(243, 121, 126);
+}
+
+.adminDivM {
+    background-color: rgb(218, 231, 255);
+    /* background-color: rgb(245, 170, 214); */
+}
+
+.adminDiv5 {
+    background-color: #fed361;
+}
+
+.adminDiv6 {
+    background-color: #a0a1a1;
+}
+
+.adminDiv7 {
+    background-color: #9bbbfb;
+}
+
+.pm{
+    height: 65px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.pm1{
+    background-image: url("resource/payment_method/mastercard_img.png");
+}
+
+.pm2{
+    background-image: url("resource/payment_method/visa_img.png");
+}
+
+.pm3{
+    background-image: url("resource/payment_method/american_express_img.png");
+}
+
+.pm4{
+    background-image: url("resource/payment_method/paypal_img.png");
+}
